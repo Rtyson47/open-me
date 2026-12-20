@@ -9,7 +9,7 @@
   const say=s=>document.getElementById('m').textContent=s;
   const k=location.hash.slice(1); addEventListener('hashchange',()=>location.reload(),{once:true});
   if(!k) return say('This link is missing its last part. Copy the whole link and try again.');
-  let b; try{const r=await fetch('page.bin?v=1797728841543'); if(!r.ok) throw 0; b=await r.arrayBuffer()}catch(e){return say("It didn't load. Check your signal and refresh.")}
+  let b; try{const r=await fetch('page.bin?v=1797729373909'); if(!r.ok) throw 0; b=await r.arrayBuffer()}catch(e){return say("It didn't load. Check your signal and refresh.")}
   try{
     const bytes=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
     const key=await crypto.subtle.importKey('raw',bytes(k.replace(/-/g,'+').replace(/_/g,'/')),'AES-GCM',false,['decrypt']);
